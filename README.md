@@ -13,7 +13,7 @@ This project allows users to create, customize, and share invitations for weddin
 ## 🛠️ Tech Stack
 - React.js (Frontend)
 - CSS / TailwindCSS for styling
-- Git & GitHub for version control
+- Git & GitHub for version control.
 
 ## 💻 Setup Instructions
 ```bash
